@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CS Form No. 212 - Personal Data Sheet (Revised 2025)</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 11px;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    .pds-page {
+      width: 900px;
+      margin: 15px auto;
+      background: #ffffff;
+      border: 1px solid #000;
+      padding: 6px 8px 10px;
+    }
+
+    /* Header */
+    .pds-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 4px;
+    }
+
+    .pds-form-no {
+      font-size: 10px;
+      line-height: 1.2;
+    }
+
+    .pds-form-no span {
+      font-size: 9px;
+    }
+
+    .pds-title {
+      flex: 1;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: .5px;
+    }
+
+    .pds-warning {
+      font-weight: bold;
+      font-size: 10px;
+      margin: 3px 0;
+    }
+
+    .pds-instruction {
+      font-size: 9px;
+      margin: 1px 0;
+    }
+
+    /* Section headers */
+    .pds-section-header {
+      margin-top: 5px;
+      background: #d9d9d9;
+      border: 1px solid #000;
+      padding: 2px 4px;
+      font-weight: bold;
+      font-size: 11px;
+    }
+
+    /* Generic table */
+    .pds-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0;
+    }
+
+    .pds-table td,
+    .pds-table th {
+      border: 1px solid #000;
+      padding: 3px 4px;
+      vertical-align: top;
+    }
+
+    .pds-label {
+      background: #e6e6e6;
+      font-weight: bold;
+    }
+
+    .pds-label.number {
+      width: 26px;
+      text-align: center;
+    }
+
+    .pds-label.small {
+      width: 140px;
+    }
+
+    .pds-input {
+      background: #fff;
+      height: 18px;
+    }
+
+    .pds-input.taller {
+      height: 26px;
+    }
+
+    .pds-empty {
+      background: #fff;
+    }
+
+    .hint {
+      font-weight: normal;
+      font-size: 9px;
+    }
+
+    .pds-checkbox {
+      display: inline-block;
+      margin-right: 10px;
+      font-weight: normal;
+    }
+
+    .pds-checkbox input {
+      margin-right: 3px;
+    }
+
+    .pds-subrow {
+      margin-top: 2px;
+    }
+
+    .pds-select-box {
+      display: inline-block;
+      vertical-align: middle;
+      width: 170px;
+      height: 16px;
+      border: 1px solid #000;
+      position: relative;
+    }
+
+    .pds-select-box::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 16px;
+      height: 100%;
+      border-left: 1px solid #000;
+      background: #e6e6e6;
+      clip-path: polygon(25% 35%, 50% 65%, 75% 35%);
+    }
+
+    .pds-family-wrapper {
+      width: 950px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid #000;
+    }
+
+    .pds-family-header {
+      background: #d9d9d9;
+      border-bottom: 1px solid #000;
+      padding: 2px 4px;
+      font-weight: bold;
+    }
+
+    .pds-family-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+    }
+
+    .pds-family-table td {
+      border: 1px solid #000;
+      padding: 3px 4px;
+      vertical-align: top;
+    }
+
+    .pds-label {
+      background: #e6e6e6;
+      font-weight: bold;
+    }
+
+    .pds-label.number {
+      width: 30px;
+      text-align: center;
+    }
+
+    .pds-note-red {
+      color: #d00000;
+      font-size: 9px;
+      font-weight: bold;
+      text-align: right;
+      padding: 2px 4px 4px;
+    }
+
+    /* EDUCATIONAL BACKGROUND */
+    .form-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 10px;
+}
+.education-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #000;
+}
+/* Header Styling */
+.main-header {
+    background-color: #d3d3d3;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px;
+    border: 1px solid #000;
+    text-align: left;
+    font-style: italic;
+}
+.column-header {
+    background-color: #f0f0f0;
+    border: 1px solid #000;
+    padding: 5px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: normal;
+    vertical-align: middle;
+    min-height: 50px;
+}
+.sub-header {
+    background-color: #f0f0f0;
+    border: 1px solid #000;
+    padding: 5px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: normal;
+    width: 60px;
+}
+/* Body Styling */
+.level-cell {
+    border: 1px solid #000;
+    padding: 8px 5px;
+    text-align: left;
+    font-size: 10px;
+    vertical-align: top;
+    background-color: #f8f8f8;
+    width: 120px;
+    height: 40px;
+}
+.input-cell {
+    border: 1px solid #000;
+    padding: 8px 5px;
+    height: 40px;
+    background-color: white;
+}
+/* Footer Styling */
+.continue-text {
+    text-align: center;
+    font-style: italic;
+    font-size: 10px;
+    padding: 5px;
+    border: 1px solid #000;
+    background-color: #f0f0f0;
+    color: #ff0000;
+}
+.signature-row {
+    height: 50px;
+}
+.signature-label,
+.date-label {
+    border: 1px solid #000;
+    padding: 5px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 11px;
+    font-style: italic;
+    background-color: #f0f0f0;
+    vertical-align: middle;
+}
+.signature-field,
+.date-field {
+    border: 1px solid #000;
+    padding: 5px;
+    background-color: white;
+    position: relative;
+}
+.signature-note {
+    color: #ff0000;
+    font-size: 10px;
+    font-weight: bold;
+    display: block;
+    text-align: center;
+    padding-top: 10px;
+}
+.date-field {
+    width: 150px;
+}
+.form-footer {
+    text-align: right;
+    font-size: 9px;
+    font-style: italic;
+    margin-top: 10px;
+    padding-right: 5px;
+}
+    /* Signature band */
+    .pds-signature-band {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+    }
+
+    .pds-signature-band td {
+      border: 1px solid #000;
+      padding: 6px 4px 3px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .pds-signature-line {
+      margin-top: 14px;
+      height: 0;
+      border-top: 1px solid #000;
+    }
+
+    .pds-signature-caption {
+      color: #d00000;
+      font-weight: bold;
+      font-size: 9px;
+      margin-top: 3px;
+    }
+
+    .pds-footer {
+      font-size: 9px;
+      text-align: right;
+      padding: 2px 4px 4px;
+    }
+    /* Red helper notes */
+    .pds-note-red {
+      color: #d00000;
+      font-size: 9px;
+      font-weight: bold;
+      text-align: right;
+      margin-top: 2px;
+    }
+
+    /* Signature row */
+    .pds-signature-row {
+      margin-top: 6px;
+    }
+
+    .pds-signature-row table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .pds-signature-row td {
+      border: 1px solid #000;
+      padding: 6px 4px 3px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 10px;
+      vertical-align: top;
+    }
+
+    .pds-signature-line {
+      margin-top: 12px;
+      height: 0;
+      border-top: 1px solid #000;
+    }
+
+    .pds-signature-caption {
+      font-weight: normal;
+      font-size: 9px;
+      margin-top: 2px;
+    }
+
+    /* Print */
+    @media print {
+      body {
+        background: #fff;
+      }
+      .pds-page {
+        margin: 0;
+        width: 100%;
+        border: none;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="pds-page">
+  <!-- HEADER -->
+  <div class="pds-header-row">
+    <div class="pds-form-no">
+      CS Form No. 212<br>
+      <span>Revised 2025</span>
+    </div>
+    <div class="pds-title">PERSONAL DATA SHEET</div>
+  </div>
+
+  <div class="pds-warning">
+    WARNING: Any misrepresentation made in the Personal Data Sheet and the Work Experience Sheet shall cause the
+    filing of administrative/criminal case/s against the person concerned.
+  </div>
+  <div class="pds-instruction">
+    READ THE ATTACHED GUIDE TO FILLING OUT THE PERSONAL DATA SHEET (PDS) BEFORE ACCOMPLISHING THE PDS FORM.
+  </div>
+  <div class="pds-instruction">
+    Print legibly if accomplished through own handwriting. Tick appropriate box (&#9744;) and use separate sheet if
+    necessary. Indicate N/A if not applicable. DO NOT ABBREVIATE.
+  </div>
+  <!-- I. PERSONAL INFORMATION -->
+  <div class="pds-section-bar">I. PERSONAL INFORMATION</div>
+
+  <table class="pds-table">
+    <!-- 1–2 Name row with name extension -->
+    <tr>
+      <td class="pds-label number" rowspan="3">1.</td>
+      <td class="pds-label" rowspan="3">
+        SURNAME<br><br>2. FIRST NAME<br><br>MIDDLE NAME
+      </td>
+      <td class="pds-input tall"></td>
+      <td class="pds-label small" rowspan="2">NAME EXTENSION (JR., SR)</td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-input tall"></td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-input tall"></td>
+      <td colspan="2" class="pds-input"></td>
+    </tr>
+
+    <!-- 3 DOB + 16 Citizenship block (right) -->
+    <tr>
+      <td class="pds-label number" rowspan="2">3.</td>
+      <td class="pds-label" rowspan="2">
+        DATE OF BIRTH<br><span class="hint">(dd/mm/yyyy)</span>
+      </td>
+      <td class="pds-input" rowspan="2"></td>
+      <td class="pds-label" colspan="2">16. CITIZENSHIP</td>
+    </tr>
+    <tr>
+      <td colspan="2" class="pds-input" style="background:#f0f0f0;">
+        <div class="pds-subrow">
+          <label class="pds-checkbox"><input type="checkbox"> Filipino</label>
+          <label class="pds-checkbox"><input type="checkbox"> Dual Citizenship</label>
+        </div>
+        <div class="pds-subrow">
+          If holder of dual citizenship, please indicate the details.
+        </div>
+        <div class="pds-subrow">
+          <label class="pds-checkbox"><input type="checkbox"> by birth</label>
+          <label class="pds-checkbox"><input type="checkbox"> by naturalization</label>
+        </div>
+        <div class="pds-subrow">
+          Pls. indicate country:
+          <span class="pds-select-box"></span>
+        </div>
+      </td>
+    </tr>
+
+    <!-- 4 Place of Birth -->
+    <tr>
+      <td class="pds-label number">4.</td>
+      <td class="pds-label">PLACE OF BIRTH</td>
+      <td class="pds-input"></td>
+      <td rowspan="3" class="pds-label" style="width: 130px;">
+        17. RESIDENTIAL ADDRESS
+      </td>
+      <td class="pds-input">
+        House/Block/Lot No.&nbsp;&nbsp; Street
+      </td>
+    </tr>
+
+    <!-- 5 Sex + residential address lines -->
+    <tr>
+      <td class="pds-label number">5.</td>
+      <td class="pds-label">SEX AT BIRTH</td>
+      <td class="pds-input">
+        <label class="pds-checkbox"><input type="checkbox"> Male</label>
+        <label class="pds-checkbox"><input type="checkbox"> Female</label>
+      </td>
+      <td class="pds-input">
+        Subdivision/Village&nbsp;&nbsp; Barangay
+      </td>
+    </tr>
+
+    <!-- 6 Civil Status + more residential -->
+    <tr>
+      <td class="pds-label number">6.</td>
+      <td class="pds-label">CIVIL STATUS</td>
+      <td class="pds-input">
+        <label class="pds-checkbox"><input type="checkbox"> Single</label>
+        <label class="pds-checkbox"><input type="checkbox"> Married</label>
+        <label class="pds-checkbox"><input type="checkbox"> Widowed</label>
+        <label class="pds-checkbox"><input type="checkbox"> Separated</label>
+        <label class="pds-checkbox"><input type="checkbox"> Other/s:</label>
+      </td>
+      <td class="pds-input">
+        City/Municipality&nbsp;&nbsp; Province
+      </td>
+    </tr>
+
+    <!-- 7,8 Height/Weight + ZIP Code -->
+    <tr>
+      <td class="pds-label number">7.</td>
+      <td class="pds-label">HEIGHT (m)</td>
+      <td class="pds-input"></td>
+      <td class="pds-label">ZIP CODE</td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label number">8.</td>
+      <td class="pds-label">WEIGHT (kg)</td>
+      <td class="pds-input"></td>
+      <td class="pds-label" rowspan="3">18. PERMANENT ADDRESS</td>
+      <td class="pds-input">
+        House/Block/Lot No.&nbsp;&nbsp; Street
+      </td>
+    </tr>
+
+    <!-- 9 Blood type + permanent address -->
+    <tr>
+      <td class="pds-label number">9.</td>
+      <td class="pds-label">BLOOD TYPE</td>
+      <td class="pds-input"></td>
+      <td class="pds-input">
+        Subdivision/Village&nbsp;&nbsp; Barangay
+      </td>
+    </tr>
+    <tr>
+      <td class="pds-label number">10.</td>
+      <td class="pds-label">UMID ID NO.</td>
+      <td class="pds-input"></td>
+      <td class="pds-input">
+        City/Municipality&nbsp;&nbsp; Province
+      </td>
+    </tr>
+
+    <!-- continuation of IDs -->
+    <tr>
+      <td class="pds-label number">11.</td>
+      <td class="pds-label">PAG-IBIG ID NO.</td>
+      <td class="pds-input"></td>
+      <td class="pds-label">ZIP CODE</td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label number">12.</td>
+      <td class="pds-label">PHILHEALTH NO.</td>
+      <td class="pds-input"></td>
+      <td class="pds-label">19. TELEPHONE NO.</td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label number">13.</td>
+      <td class="pds-label">PSN/PhilSys Number (PSN)</td>
+      <td class="pds-input"></td>
+      <td class="pds-label">20. MOBILE NO.</td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label number">14.</td>
+      <td class="pds-label">TIN NO.</td>
+      <td class="pds-input"></td>
+      <td class="pds-label">21. E-MAIL ADDRESS (if any)</td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label number">15.</td>
+      <td class="pds-label">AGENCY EMPLOYEE NO.</td>
+      <td class="pds-input"></td>
+      <td colspan="2"></td>
+    </tr>
+  </table>
+
+  <!-- II. FAMILY BACKGROUND – uses same visual style as educ background -->
+  <div class="pds-section-bar">II. FAMILY BACKGROUND</div>
+
+  <table class="pds-table">
+    <!-- Headers for spouse/children/date of birth -->
+    <tr>
+      <td class="pds-label number" rowspan="7">22.</td>
+      <td class="pds-label" style="width: 210px;">
+        SPOUSE'S SURNAME<br>FIRST NAME<br>MIDDLE NAME
+      </td>
+      <td class="pds-label" style="width: 360px;">
+        23. NAME OF CHILDREN (Write full name and list all)
+      </td>
+      <td class="pds-label" style="width: 180px;">
+        DATE OF BIRTH (dd/mm/yyyy)
+      </td>
+    </tr>
+    <tr>
+      <td class="pds-input"></td>
+      <td class="pds-input"></td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label">NAME EXTENSION (JR., SR)</td>
+      <td class="pds-input"></td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label">FIRST NAME</td>
+      <td class="pds-input"></td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label">MIDDLE NAME</td>
+      <td class="pds-input"></td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label">OCCUPATION</td>
+      <td class="pds-input"></td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label">
+        EMPLOYER/BUSINESS NAME<br>BUSINESS ADDRESS<br>TELEPHONE NO.
+      </td>
+      <td class="pds-input"></td>
+      <td class="pds-input"></td>
+    </tr>
+
+    <!-- Father -->
+    <tr>
+      <td class="pds-label number" rowspan="3">24.</td>
+      <td class="pds-label">FATHER'S SURNAME</td>
+      <td class="pds-label">NAME EXTENSION (JR., SR)</td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label">FIRST NAME</td>
+      <td class="pds-input"></td>
+      <td class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label">MIDDLE NAME</td>
+      <td class="pds-input"></td>
+      <td class="pds-input"></td>
+    </tr>
+
+    <!-- Mother -->
+    <tr>
+      <td class="pds-label number" rowspan="4">25.</td>
+      <td class="pds-label">MOTHER'S MAIDEN NAME</td>
+      <td colspan="2" class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label">SURNAME</td>
+      <td colspan="2" class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label">FIRST NAME</td>
+      <td colspan="2" class="pds-input"></td>
+    </tr>
+    <tr>
+      <td class="pds-label">MIDDLE NAME</td>
+      <td colspan="2" class="pds-input"></td>
+    </tr>
+  </table>
+
+  <div class="pds-note-red">(Continue on separate sheet if necessary)</div>
+</div>
+<div class="form-container">
+    <table class="education-table">
+        <!-- Header -->
+        <thead>
+            <tr>
+                <th colspan="7" class="main-header">III. EDUCATIONAL BACKGROUND</th>
+            </tr>
+            <tr>
+                <th rowspan="2" class="column-header">26.<br>LEVEL</th>
+                <th rowspan="2" class="column-header">NAME OF SCHOOL<br>(Write in full)</th>
+                <th rowspan="2" class="column-header">BASIC EDUCATION/DEGREE/COURSE<br>(Write in full)</th>
+                <th colspan="2" class="column-header">PERIOD OF ATTENDANCE</th>
+                <th rowspan="2" class="column-header">HIGHEST LEVEL/<br>UNITS EARNED<br>(if not graduated)</th>
+                <th rowspan="2" class="column-header">YEAR<br>GRADUATED</th>
+                <th rowspan="2" class="column-header">SCHOLARSHIP/<br>ACADEMIC<br>HONORS RECEIVED</th>
+            </tr>
+            <tr>
+                <th class="sub-header">From</th>
+                <th class="sub-header">To</th>
+            </tr>
+        </thead>
+        
+        <!-- Body -->
+        <tbody>
+            <tr>
+                <td class="level-cell">ELEMENTARY</td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+            </tr>
+            <tr>
+                <td class="level-cell">SECONDARY</td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+            </tr>
+            <tr>
+                <td class="level-cell">VOCATIONAL /<br>TRADE COURSE</td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+            </tr>
+            <tr>
+                <td class="level-cell">COLLEGE</td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+            </tr>
+            <tr>
+                <td class="level-cell">GRADUATE STUDIES</td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+                <td class="input-cell"></td>
+            </tr>
+        </tbody>
+        
+        <!-- Footer -->
+        <tfoot>
+            <tr>
+                <td colspan="8" class="continue-text">(Continue on separate sheet if necessary)</td>
+            </tr>
+            <tr class="signature-row">
+                <td class="signature-label">SIGNATURE</td>
+                <td colspan="5" class="signature-field">
+                    <span class="signature-note">(wet signature/e-signature/digital certificate)</span>
+                </td>
+                <td class="date-label">DATE</td>
+                <td class="date-field"></td>
+            </tr>
+        </tfoot>
+    </table>
+    
+    <div class="form-footer">
+        CS FORM 212 (Revised 2025), Page 1 of 4
+    </div>
+</div>
+</body>
+</html>
